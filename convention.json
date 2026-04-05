@@ -1,0 +1,11 @@
+{
+  "required_fields": ["summary", "description", "assignee", "components"],
+  "require_estimate": true,
+  "estimate_field": "storyPoints",
+  "required_by_type": {
+    "bug": ["summary", "description", "assignee", "components"],
+    "task": ["summary", "description", "assignee"],
+    "epic": ["summary", "description", "components"]
+  },
+  "comment_template": "[AI Agent]: Hi {assignee_name}, this issue is missing required fields: {missing_fields}. Could you please fill them in?"
+}
